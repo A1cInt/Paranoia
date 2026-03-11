@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Paranoia</string>
+    <string name="tab_view">Просмотр</string>
+    <string name="tab_fandoms">Фендомы</string>
+    <string name="tab_settings">Настройки</string>
+
+    <string name="settings_appearance">Внешний вид</string>
+    <string name="theme_system">Системная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="amoled_title">AMOLED режим</string>
+    <string name="amoled_desc">Истинный чёрный цвет для экономии энергии</string>
+    <string name="monet_title">Monet (Dynamic Color)</string>
+    <string name="monet_desc">Цветовая палитра на основе обоев системы</string>
+    <string name="fullscreen_title">Полноэкранный режим</string>
+    <string name="fullscreen_desc">Скрыть статус-бар и панель навигации</string>
+
+    <string name="language_title">Язык приложения</string>
+    <string name="lang_system">Системный</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+
+    <string name="spoofing_title">Маскировка (Spoofing)</string>
+    <string name="spoof_default">По умолчанию</string>
+    <string name="spoof_android">Android (Chrome)</string>
+    <string name="spoof_windows">Windows (Chrome)</string>
+    <string name="spoof_mac">macOS (Safari)</string>
+    <string name="spoof_linux">Linux (Firefox)</string>
+    <string name="spoof_hardware">RAM: %1$dGB | CPU: %2$d</string>
+    <string name="webrtc_title">Блокировка WebRTC</string>
+    <string name="webrtc_desc">Защита от утечек IP-адресов</string>
+
+    <string name="data_title">Данные</string>
+    <string name="export_title">Экспорт фендомов</string>
+    <string name="export_desc">Скопировать список в буфер обмена</string>
+    <string name="import_title">Импорт фендомов</string>
+    <string name="import_desc">Восстановить список из текста</string>
+
+    <string name="debug_title">Отладка и логи</string>
+    <string name="debug_info">Debug Info</string>
+    <string name="debug_device">Устройство: %1$s</string>
+    <string name="debug_api">API: %1$d</string>
+    <string name="debug_cpu">Процессор: %1$s</string>
+    <string name="debug_arch">Архитектура: %1$s</string>
+    <string name="save_logs_title">Сохранить логи в файл</string>
+    <string name="save_logs_desc">Выгрузить все доступные логи в .txt</string>
+    <string name="share_logs_title">Поделиться логами</string>
+    <string name="share_logs_desc">Отправить текстом последний буфер (без лимита строк)</string>
+
+    <string name="contacts_title">Связь со мной</string>
+    <string name="contact_pm_title">Личные сообщения (@alcint)</string>
+    <string name="contact_pm_desc">Написать разработчику в Telegram</string>
+    <string name="contact_channel_title">Телеграм канал (t.me/comalcint)</string>
+    <string name="contact_channel_desc">Следить за новостями</string>
+
+    <string name="add_fandom_title">Добавить фендом</string>
+    <string name="fandom_name">Название</string>
+    <string name="fandom_url">Ссылка</string>
+    <string name="btn_add">Добавить</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_restore">Восстановить</string>
+    <string name="desc_delete_fandom">Удалить фендом</string>
+    <string name="desc_add_fandom">Добавить</string>
+    <string name="import_hint">Вставьте код экспорта</string>
+    <string name="share_logs_chooser">Поделиться логами</string>
+    <string name="url_prefix">https://</string>
+
+    <string name="toast_export_success">Фендомы скопированы в буфер обмена</string>
+    <string name="toast_export_empty">Список фендомов пуст</string>
+    <string name="toast_import_success">Успешно импортировано</string>
+    <string name="toast_import_error">Ошибка формата</string>
+    <string name="toast_logs_saved">Логи сохранены</string>
+    <string name="toast_logs_error">Ошибка сохранения</string>
+    <string name="toast_logs_fetch_error">Ошибка при получении логов</string>
+</resources>

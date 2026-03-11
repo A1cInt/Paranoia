@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Paranoia</string>
+    <string name="tab_view">View</string>
+    <string name="tab_fandoms">Fandoms</string>
+    <string name="tab_settings">Settings</string>
+
+    <string name="settings_appearance">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="amoled_title">AMOLED Mode</string>
+    <string name="amoled_desc">True black color for battery saving</string>
+    <string name="monet_title">Monet (Dynamic Color)</string>
+    <string name="monet_desc">Color palette based on system wallpaper</string>
+    <string name="fullscreen_title">Full Screen Mode</string>
+    <string name="fullscreen_desc">Hide status bar and navigation bar</string>
+
+    <string name="language_title">App Language</string>
+    <string name="lang_system">System</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+
+    <string name="spoofing_title">Spoofing</string>
+    <string name="spoof_default">Default</string>
+    <string name="spoof_android">Android (Chrome)</string>
+    <string name="spoof_windows">Windows (Chrome)</string>
+    <string name="spoof_mac">macOS (Safari)</string>
+    <string name="spoof_linux">Linux (Firefox)</string>
+    <string name="spoof_hardware">RAM: %1$dGB | CPU: %2$d</string>
+    <string name="webrtc_title">Block WebRTC</string>
+    <string name="webrtc_desc">Protection against IP address leaks</string>
+
+    <string name="data_title">Data</string>
+    <string name="export_title">Export Fandoms</string>
+    <string name="export_desc">Copy the list to clipboard</string>
+    <string name="import_title">Import Fandoms</string>
+    <string name="import_desc">Restore the list from text</string>
+
+    <string name="debug_title">Debug &amp; Logs</string>
+    <string name="debug_info">Debug Info</string>
+    <string name="debug_device">Device: %1$s</string>
+    <string name="debug_api">API: %1$d</string>
+    <string name="debug_cpu">CPU: %1$s</string>
+    <string name="debug_arch">Architecture: %1$s</string>
+    <string name="save_logs_title">Save logs to file</string>
+    <string name="save_logs_desc">Export all available logs to .txt</string>
+    <string name="share_logs_title">Share logs</string>
+    <string name="share_logs_desc">Send the latest buffer as text (no line limit)</string>
+
+    <string name="contacts_title">Contact Me</string>
+    <string name="contact_pm_title">Private Messages (@alcint)</string>
+    <string name="contact_pm_desc">Write to the developer on Telegram</string>
+    <string name="contact_channel_title">Telegram Channel (t.me/comalcint)</string>
+    <string name="contact_channel_desc">Follow the news</string>
+
+    <string name="add_fandom_title">Add Fandom</string>
+    <string name="fandom_name">Name</string>
+    <string name="fandom_url">URL</string>
+    <string name="btn_add">Add</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_restore">Restore</string>
+    <string name="desc_delete_fandom">Delete fandom</string>
+    <string name="desc_add_fandom">Add</string>
+    <string name="import_hint">Paste export code</string>
+    <string name="share_logs_chooser">Share logs</string>
+    <string name="url_prefix">https://</string>
+
+    <string name="toast_export_success">Fandoms copied to clipboard</string>
+    <string name="toast_export_empty">Fandom list is empty</string>
+    <string name="toast_import_success">Imported successfully</string>
+    <string name="toast_import_error">Format error</string>
+    <string name="toast_logs_saved">Logs saved</string>
+    <string name="toast_logs_error">Save error</string>
+    <string name="toast_logs_fetch_error">Error fetching logs</string>
+</resources>
